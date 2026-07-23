@@ -48,6 +48,25 @@
       50% { transform: translateY(-12px); }
     }
     .animate-float { animation: float 3s ease-in-out infinite; }
+
+    .marquee-text {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 20s linear infinite;
+    }
+
+    .marquee-text:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes marquee-scroll {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
   </style>
 </head>
 <body class="font-sans text-neutral-800 bg-white">
@@ -55,9 +74,17 @@
   <!-- ==================== NAVBAR ==================== -->
   <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 h-20 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-neutral-200">
     <div class="max-w-7xl mx-auto px-6 h-full flex items-center justify-between">
-      <a href="#home" class="flex items-center gap-3 group">
-        <img src="images/logo.png" alt="Kreatama" class="h-24 w-auto object-contain group-hover:scale-105 transition-transform duration-300">
-      </a>
+      <div class="flex items-center gap-4 flex-1 min-w-0">
+        <a href="#home" class="flex items-center group flex-shrink-0">
+          <img src="images/logo-2.png" alt="Kreatama" class="h-16 w-auto object-contain group-hover:scale-105 transition-transform duration-300">
+        </a>
+        <div class="hidden md:block overflow-hidden whitespace-nowrap max-w-[300px] lg:max-w-[400px]">
+          <div class="marquee-text">
+            <span class="text-xs text-neutral-400 font-medium">MEP Reliable Contractor &nbsp;•&nbsp; Mechanical &nbsp;•&nbsp; Electrical &nbsp;•&nbsp; Plumbing &nbsp;•&nbsp; AI Solutions &nbsp;•&nbsp; IoT Solutions &nbsp;•&nbsp; Smart Building &nbsp;•&nbsp; Fire Protection &nbsp;•&nbsp; Industrial Maintenance &nbsp;•&nbsp;</span>
+            <span class="text-xs text-neutral-400 font-medium">MEP Reliable Contractor &nbsp;•&nbsp; Mechanical &nbsp;•&nbsp; Electrical &nbsp;•&nbsp; Plumbing &nbsp;•&nbsp; AI Solutions &nbsp;•&nbsp; IoT Solutions &nbsp;•&nbsp; Smart Building &nbsp;•&nbsp; Fire Protection &nbsp;•&nbsp; Industrial Maintenance &nbsp;•&nbsp;</span>
+          </div>
+        </div>
+      </div>
       <ul class="hidden lg:flex items-center gap-1">
         <li><a href="#home" class="nav-link px-4 py-2 text-sm font-medium text-neutral-600 hover:text-brand-600 rounded-lg hover:bg-brand-50 transition-all duration-150">Home</a></li>
         <li><a href="#about" class="nav-link px-4 py-2 text-sm font-medium text-neutral-600 hover:text-brand-600 rounded-lg hover:bg-brand-50 transition-all duration-150">About</a></li>
@@ -726,7 +753,7 @@
             </div>
             <div>
               <h4 class="text-sm font-bold text-brand-800 mb-1">Alamat Kantor</h4>
-              <p class="text-sm text-neutral-500 leading-relaxed">Gedung IS plaza Lantai 5<br>Jalan Pramuka Kav 150 Rt 009 / Rw 05 <br>Utan Kayu, Matraman<br>Jakarta Timur, 14240</p>
+              <p class="text-sm text-neutral-500 leading-relaxed">Gedung IS plaza Lantai 5<br>Jalan Pramuka Kav 150 Rt 009 / Rw 05 <br>Utan Kayu, Matraman<br>Jakarta Timur, 13120</p>
             </div>
           </div>
           <div class="flex items-start gap-4">
